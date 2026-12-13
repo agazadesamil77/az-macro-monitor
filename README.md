@@ -1,6 +1,6 @@
 # Azərbaycan makroiqtisadi monitoru
 
-**[Canlı dashboard-a bax](https://HESAB_ADINIZ.shinyapps.io/az-macro-monitor/)**
+**[Canlı dashboard-a bax](https://ashamil.shinyapps.io/az-macro-monitor/)**
 
 Neft qiyməti və valyuta məzənnələri Azərbaycanda inflyasiyadan **neçə ay əvvəl** hərəkət edir?
 
